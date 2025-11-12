@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Crumbs Bakery | Artisan Baked Goods</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-birthday-cake logo-icon"></i>
+                <h1>Sweet Crumbs Bakery</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Build Your Cake</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <i class="fas fa-search"></i>
+                <i class="fas fa-user"></i>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">3</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Freshly Baked with Love</h2>
+            <p>Indulge in our artisan cakes, pastries, and cupcakes made from the finest ingredients. Every bite is a moment of pure bliss.</p>
+            <a href="#" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Category Filters & Products -->
+    <section class="categories">
+        <div class="container">
+            <h2>Our Delicious Creations</h2>
+            <div class="category-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="cakes">Cakes</button>
+                <button class="filter-btn" data-filter="pastries">Pastries</button>
+                <button class="filter-btn" data-filter="cupcakes">Cupcakes</button>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="cakes">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1089&q=80');"></div>
+                    <div class="product-info">
+                        <h3>Chocolate Fudge Cake</h3>
+                        <p>Rich, moist chocolate cake with creamy fudge frosting</p>
+                        <div class="product-price">
+                            <span class="price">$32.99</span>
+                            <div class="add-to-cart">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card" data-category="cupcakes">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1586985288625-4873cf77c779?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');"></div>
+                    <div class="product-info">
+                        <h3>Red Velvet Cupcakes</h3>
+                        <p>Classic red velvet with cream cheese frosting</p>
+                        <div class="product-price">
+                            <span class="price">$24.99</span>
+                            <div class="add-to-cart">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card" data-category="pastries">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80');"></div>
+                    <div class="product-info">
+                        <h3>Fruit Tartlets</h3>
+                        <p>Buttery pastry with vanilla custard and fresh fruits</p>
+                        <div class="product-price">
+                            <span class="price">$18.99</span>
+                            <div class="add-to-cart">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card" data-category="pastries">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1559628129-67cf63b72248?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80');"></div>
+                    <div class="product-info">
+                        <h3>Croissants</h3>
+                        <p>Flaky, buttery croissants baked fresh daily</p>
+                        <div class="product-price">
+                            <span class="price">$14.99</span>
+                            <div class="add-to-cart">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Build Your Cake Section -->
+    <section class="custom-cake">
+        <div class="container">
+            <h2>Build Your Dream Cake</h2>
+            <div class="customizer-container">
+                <div class="cake-preview">
+                    <div class="cake-image">
+                        <img id="cakePreview" src="" alt="Your Custom Cake" style="max-width: 100%; display: none;">
+                        <div id="cakePlaceholder">Your Custom Cake Preview</div>
+                    </div>
+                    <p>Design your perfect cake by selecting options below</p>
+                </div>
+                <div class="cake-options">
+                    <div class="option-group">
+                        <h3>Cake Size</h3>
+                        <div class="option-buttons">
+                            <button class="option-btn active" data-option="size" data-value="6round" data-price="35.99">6" Round</button>
+                            <button class="option-btn" data-option="size" data-value="8round" data-price="45.99">8" Round</button>
+                            <button class="option-btn" data-option="size" data-value="10round" data-price="55.99">10" Round</button>
+                            <button class="option-btn" data-option="size" data-value="sheet" data-price="65.99">Sheet Cake</button>
+                        </div>
+                    </div>
+                    <div class="option-group">
+                        <h3>Cake Flavor</h3>
+                        <div class="option-buttons">
+                            <button class="option-btn active" data-option="flavor" data-value="vanilla">Vanilla</button>
+                            <button class="option-btn" data-option="flavor" data-value="chocolate">Chocolate</button>
+                            <button class="option-btn" data-option="flavor" data-value="redvelvet">Red Velvet</button>
+                            <button class="option-btn" data-option="flavor" data-value="lemon">Lemon</button>
+                            <button class="option-btn" data-option="flavor" data-value="carrot">Carrot</button>
+                        </div>
+                    </div>
+                    <div class="option-group">
+                        <h3>Frosting</h3>
+                        <div class="option-buttons">
+                            <button class="option-btn active" data-option="frosting" data-value="buttercream">Buttercream</button>
+                            <button class="option-btn" data-option="frosting" data-value="creamcheese">Cream Cheese</button>
+                            <button class="option-btn" data-option="frosting" data-value="ganache">Chocolate Ganache</button>
+                            <button class="option-btn" data-option="frosting" data-value="whipped">Whipped Cream</button>
+                        </div>
+                    </div>
+                    <div class="option-group">
+                        <h3>Decoration</h3>
+                        <div class="option-buttons">
+                            <button class="option-btn active" data-option="decoration" data-value="flowers" data-price="5.00">Fresh Flowers</button>
+                            <button class="option-btn" data-option="decoration" data-value="fruit" data-price="4.00">Fruit Topping</button>
+                            <button class="option-btn" data-option="decoration" data-value="drip" data-price="3.00">Chocolate Drip</button>
+                            <button class="option-btn" data-option="decoration" data-value="message" data-price="2.00">Custom Message</button>
+                        </div>
+                    </div>
+                    <div class="custom-total">
+                        <div>
+                            <h3>Your Custom Cake</h3>
+                            <p>Estimated delivery: 3-5 days</p>
+                        </div>
+                        <div class="total-price">$45.99</div>
+                    </div>
+                    <button class="btn add-custom-cake" style="width: 100%; margin-top: 20px;">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <div class="reviews-container">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-img">JS</div>
+                        <div class="reviewer-info">
+                            <h4>Jessica Smith</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">The birthday cake I ordered was absolutely stunning and tasted even better than it looked! Everyone at the party was asking where I got it.</p>
+                </div>
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-img">MR</div>
+                        <div class="reviewer-info">
+                            <h4>Michael Rodriguez</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">I've tried many bakeries, but Sweet Crumbs has the most delicious pastries. The croissants are perfectly flaky and buttery.</p>
+                </div>
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-img">AP</div>
+                        <div class="reviewer-info">
+                            <h4>Amanda Patel</h4>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">The custom cake builder is amazing! I created exactly what I wanted for my daughter's birthday. The process was so easy and the result was perfect.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog">
+        <div class="container">
+            <h2>Baking Tips & Recipes</h2>
+            <div class="blog-posts">
+                <!-- Blog Post 1 -->
+                <div class="blog-card">
+                    <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=765&q=80');"></div>
+                    <div class="blog-content">
+                        <h3>5 Tips for Perfect Cake Frosting</h3>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> June 12, 2023</span>
+                            <span><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <p class="blog-excerpt">Learn professional techniques to achieve smooth, beautiful frosting on your homemade cakes.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Blog Post 2 -->
+                <div class="blog-card">
+                    <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1483695028939-5bb13f8648b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');"></div>
+                    <div class="blog-content">
+                        <h3>The Science of Perfect Pastry</h3>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> May 28, 2023</span>
+                            <span><i class="far fa-clock"></i> 8 min read</span>
+                        </div>
+                        <p class="blog-excerpt">Understanding the role of temperature and ingredients in creating flaky, tender pastries.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Blog Post 3 -->
+                <div class="blog-card">
+                    <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1571115764595-644a1f56a55c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=765&q=80');"></div>
+                    <div class="blog-content">
+                        <h3>Seasonal Fruit Desserts for Summer</h3>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> May 15, 2023</span>
+                            <span><i class="far fa-clock"></i> 6 min read</span>
+                        </div>
+                        <p class="blog-excerpt">Make the most of summer fruits with these refreshing and beautiful dessert recipes.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Sweet Crumbs Bakery</h3>
+                    <p>Freshly baked goods made with love and the finest ingredients since 2010.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="#">All Products</a></li>
+                        <li><a href="#">Cakes</a></li>
+                        <li><a href="#">Pastries</a></li>
+                        <li><a href="#">Cupcakes</a></li>
+                        <li><a href="#">Seasonal Specials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to receive updates, access to exclusive deals, and baking tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Sweet Crumbs Bakery. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
