@@ -1,10 +1,10 @@
 # Sweet Crumbs Bakery - E-commerce Website
 
-## 📋 Project Overview
+## Project Overview
 
 A beautiful, responsive e-commerce website for Sweet Crumbs Bakery built with HTML, CSS, and JavaScript. This template is designed to be easily integrated with WordPress and WooCommerce for small business use.
 
-## 🎯 Features
+## Features
 
 - **Elegant Design**: Warm, appetizing color scheme (cream, pink, brown)
 - **Product Catalog**: Filterable product gallery with categories (cakes, pastries, cupcakes)
@@ -14,7 +14,7 @@ A beautiful, responsive e-commerce website for Sweet Crumbs Bakery built with HT
 - **Responsive Design**: Mobile-friendly across all devices
 - **E-commerce Ready**: Shopping cart functionality and checkout preparation
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **Frontend**: HTML5, CSS3, JavaScript (ES6+)
 - **Fonts**: Google Fonts (Dancing Script, Open Sans)
@@ -22,7 +22,7 @@ A beautiful, responsive e-commerce website for Sweet Crumbs Bakery built with HT
 - **Images**: Unsplash (placeholder images)
 - **Platform Ready**: WordPress/WooCommerce compatible
 
-## 📁 File Structure
+## File Structure
 
 ```
 sweet-crumbs-bakery/
@@ -36,7 +36,7 @@ sweet-crumbs-bakery/
 └── README.md              # This file
 ```
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 ### Option 1: Direct Browser Usage
 1. Download all files maintaining the folder structure
@@ -101,7 +101,7 @@ Edit the products grid in `index.html`:
 </div>
 ```
 
-## 🔧 WordPress/WooCommerce Integration Steps
+## WordPress/WooCommerce Integration Steps
 
 ### 1. Theme Conversion
 - Convert HTML to WordPress theme files
@@ -124,13 +124,13 @@ Edit the products grid in `index.html`:
 - Create custom post type for recipes if needed
 - Implement categories and tags
 
-## 📱 Responsive Breakpoints
+## Responsive Breakpoints
 
 - **Desktop**: 1200px and above
 - **Tablet**: 768px - 1199px
 - **Mobile**: 320px - 767px
 
-## 🌐 Browser Compatibility
+## Browser Compatibility
 
 - Chrome (latest)
 - Firefox (latest)
@@ -138,7 +138,7 @@ Edit the products grid in `index.html`:
 - Edge (latest)
 - Mobile browsers (iOS Safari, Chrome Mobile)
 
-## 📞 Support & Documentation
+## Support & Documentation
 
 ### Key JavaScript Functions
 - `initCategoryFilters()` - Product category filtering
@@ -152,7 +152,7 @@ Edit the products grid in `index.html`:
 - BEM-inspired naming convention
 - CSS custom properties for theming
 
-## 🔄 Future Enhancements
+## Future Enhancements
 
 - [ ] User authentication system
 - [ ] Product search functionality
@@ -165,11 +165,11 @@ Edit the products grid in `index.html`:
 - [ ] Multi-language support
 - [ ] Dark mode theme
 
-## 📄 License
+## License
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## 👥 Contributing
+## Contributing
 
 1. Fork the project
 2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
@@ -177,14 +177,14 @@ This project is open source and available under the [MIT License](LICENSE).
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📧 Contact
+## Contact
 
 For questions or support regarding this template:
-- Email: development@sweetcrumbsbakery.com
+- Email: mahovebrian@gmail.com
 - Website: www.sweetcrumbsbakery.com
 
 ---
 
 **Note**: This is a frontend template. For full e-commerce functionality, integration with WordPress and WooCommerce is required. Payment processing, user accounts, and inventory management would be handled through the WooCommerce platform.
 
-**Last Updated**: October 2023
+**Last Updated**: Nov 2025
